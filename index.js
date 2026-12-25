@@ -6,15 +6,21 @@ onScroll();
 
 // Fade sections in as they scroll into view
 const io = new IntersectionObserver(
-  (entries) => entries.forEach((e) => {
-    if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
-  }),
-  { threshold: 0.12 }
+  (entries) =>
+    entries.forEach((e) => {
+      if (e.isIntersecting) {
+        e.target.classList.add("in");
+        io.unobserve(e.target);
+      }
+    }),
+  { threshold: 0.12 },
 );
 document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
 
 // Keep the copyright year current
-document.querySelectorAll("[data-year]").forEach((el) => (el.textContent = new Date().getFullYear()));
+document
+  .querySelectorAll("[data-year]")
+  .forEach((el) => (el.textContent = new Date().getFullYear()));
 
 // Gallery lightbox: tap a photo to view it full-size, swipe or use arrow keys to browse
 const items = [...document.querySelectorAll("[data-full]")];
@@ -49,7 +55,9 @@ if (lb && items.length) {
   lb.querySelector(".lb-close").addEventListener("click", close);
   lb.querySelector(".lb-prev").addEventListener("click", () => show(index - 1));
   lb.querySelector(".lb-next").addEventListener("click", () => show(index + 1));
-  lb.addEventListener("click", (e) => { if (e.target === lb) close(); });
+  lb.addEventListener("click", (e) => {
+    if (e.target === lb) close();
+  });
 
   document.addEventListener("keydown", (e) => {
     if (!lb.classList.contains("open")) return;
