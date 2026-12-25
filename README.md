@@ -1,2 +1,5 @@
 # nailsbyavni
-Check it out: https://avneetkaur17.github.io/nailsbyavni/
+
+Nail art portfolio by Avni.
+
+Live site: https://nailsbyavni.vercel.app
