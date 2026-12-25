@@ -1,53 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Creative nail art portfolio by Avni, showcasing aesthetic and floral nail designs.">
-    <title>Nails by Avni | Nail Art Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Creative nail art portfolio by Avni, showcasing aesthetic, minimal and floral nail designs.">
+  <meta name="theme-color" content="#fbf7f4">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Nails by Avni">
+  <title>About | Nails by Avni</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="images/icon-192.png">
+  <link rel="apple-touch-icon" href="images/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header id="header">
-        <div class="container">
-            <div class="title">@NAILSBYAVNI</div>
-            <nav id="navbar">
-            <a href="index.html">Home</a>
-            <a href="about.html" class="active">About</a>
-            <a href="photo-gallery.html">Photo Gallery</a>
-            <a href="connect.html">Connect</a>
-            </nav>
+  <header class="appbar">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="images/icon-192.png" alt="">nailsbyavni</a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active" aria-current="page">About</a>
+        <a href="photo-gallery.html">Gallery</a>
+        <a href="connect.html">Connect</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="wrap about">
+        <div class="about-photo reveal">
+          <img src="images/thumbs/img1.jpg" alt="Avni's glossy red manicure">
+          <div class="badge card">💅 Hobby turned passion</div>
         </div>
-    </header>
-    <div class="background"></div>
-
-    <main>
-        <section class="infobox">
-            <h2>About Me 💅🏻</h2>
-            <p>Hi! I'm Avni — a passionate nail artist who loves to turn fingertips into mini canvases of creativity. My journey started as a personal hobby and grew into a full-blown love for color, design, and expression through nails.</p>
-
-            <p>I specialize in minimal, floral, and aesthetic designs, and I love experimenting with new trends from Instagram and Pinterest. My goal is to make every set feel special, detailed, and personal. 💅🏻</p>
-
-            <p>Thank you for visiting my portfolio. I hope it inspires you as much as it inspires me to create!</p>
-
-            <hr style="margin: 2rem 0; border: none; border-top: 1px solid #ccc;">
-
-            <p style="font-weight: bold; font-size: 1.1rem;">
-                If you like my content, don’t forget to follow me on 
-            <a href="https://www.instagram.com/nailsbyavni?igsh=aHpuZTNzY3RjY3Bx" target="_blank" style="color: #538564; text-decoration: none;">Instagram</a> 
-                and 
-            <a href="https://pin.it/4hgQCpI7k" target="_blank" style="color: #538564; text-decoration: none;">Pinterest</a> 
-                for more nail inspiration!
-  </p>
+        <div class="reveal">
+          <span class="chip">👋 Hi, I'm Avni</span>
+          <h1>About me</h1>
+          <p>I'm a nail artist who loves turning fingertips into mini canvases. It started as a personal hobby and grew into a full-blown love for colour, design and expression through nails.</p>
+          <p>I like experimenting with new trends from Instagram and Pinterest. My goal is to make every set feel special, detailed and personal.</p>
+          <div class="stats">
+            <div class="card"><strong>🌸</strong><span>Floral</span></div>
+            <div class="card"><strong>🤍</strong><span>Minimal</span></div>
+            <div class="card"><strong>✨</strong><span>Aesthetic</span></div>
+          </div>
+          <p>Thanks for visiting my portfolio. I hope it inspires you as much as it inspires me to create!</p>
+          <div class="actions" style="display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem">
+            <a class="btn btn-primary" href="https://www.instagram.com/nailsbyavni?igsh=aHpuZTNzY3RjY3Bx" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg> Follow on Instagram</a>
+            <a class="btn btn-ghost" href="https://pin.it/4hgQCpI7k" target="_blank" rel="noopener">Pinterest</a>
+          </div>
+        </div>
+      </div>
     </section>
+  </main>
 
-        <hr>
-    </main>
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="index.html">nailsbyavni</a>
+      <div>Made with 💗 by Avneet Kaur · &copy; <span data-year>2026</span></div>
+    </div>
+  </footer>
 
-    <footer>
-        <div class="footer">By: Avneet Kaur &copy; 2025 copyright reserved</div>
-    </footer>
+  <nav class="tabbar" aria-label="Main">
+    <a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></a>
+    <a href="about.html" class="active" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>About</span></a>
+    <a href="photo-gallery.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg><span>Gallery</span></a>
+    <a href="connect.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.3 7.8 3.6 4.5 7 4.5c2 0 3.6 1.1 5 3 1.4-1.9 3-3 5-3 3.4 0 5.7 3.3 4.3 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg><span>Connect</span></a>
+  </nav>
 
-    <script src="index.js"></script>
+  <script src="index.js"></script>
 </body>
 </html>
